@@ -1,2 +1,2 @@
-Meeting summary
+### Meeting summary
 * Meeting 1 
