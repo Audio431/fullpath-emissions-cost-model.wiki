@@ -5,7 +5,7 @@ a remote control interface for the web browser using driver server and communica
 Most of them follow the standard [W3C WebDriver](https://w3c.github.io/webdriver/) which provide structure of the protocol and how this driver  will be implemented.
 
 # Components
-Webdriver normally communicate between two sides [more info](https://w3c.github.io/webdriver/#nodes)
+Webdriver normally communicate between two sides. [more info](https://w3c.github.io/webdriver/#nodes)
 ## Local end (Client side)
 provides a API on top of this protocol in the form of language-specific libraries.
 ## Remote end (Server side)
