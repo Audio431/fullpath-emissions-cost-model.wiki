@@ -6,6 +6,7 @@
 
 # Resources
 <details>
-    <summary>Firefox</summary>
+<summary>Firefox</summary>
+Gecko driver
     
 </details>
