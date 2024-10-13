@@ -8,8 +8,8 @@
 <details>
 <summary> Tools for retrieving the metrics data  </summary>
 WebDriver
-
-<summary>Firefox</summary>
+</details>
+<details>
+<summary>Firefox </summary>
 Gecko driver
-
 </details>
