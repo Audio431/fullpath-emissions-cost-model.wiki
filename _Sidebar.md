@@ -1,3 +1,10 @@
+<style>
+  summary {
+    font-size: 24px; /* Change this value to adjust the size */
+    font-weight: bold;
+  }
+</style>
+
 # Meeting summary
 <details>
 <h1><summary > Meetings </summary>
