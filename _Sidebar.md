@@ -8,5 +8,5 @@
 <details>
 <summary>Firefox</summary>
 Gecko driver
-    
+
 </details>
