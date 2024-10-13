@@ -1,4 +1,3 @@
-# What is WebDriver?
 a remote control interface for the web browser using driver server and communicate via wire protocol. <a href=https://developer.mozilla.org/en-US/docs/Web/WebDriver>more info</a>
 
 # Components
