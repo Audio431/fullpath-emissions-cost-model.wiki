@@ -6,6 +6,9 @@
 
 # Resources
 <details>
+<summary> Tools for retrieving the metrics data  <summary>
+WebDriver
+
 <summary>Firefox</summary>
 Gecko driver
 
