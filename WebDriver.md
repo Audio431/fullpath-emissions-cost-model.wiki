@@ -10,7 +10,7 @@ Webdriver normally communicate between two sides:
 provides a API on top of this protocol in the form of language-specific libraries.
 ## Remote end (Server side)
 handles browser commands
-classified into two types of nodes: intermediary nodes and endpoint nodes:
+classified into two types of nodes:
 * Intermediary Node:
   * Acts as a proxy between the local end (client) and the remote end (browser)
   * It forwards the communication but does not directly implement the steps of the protocol that interact with the browser.
