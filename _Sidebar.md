@@ -6,6 +6,6 @@
 
 # Resources
 <details>
-    <h3>Toggle Switch</h3>
-    Foldable Content[enter image description here][1]
+    <summary>Firefox</summary>
+    
 </details>
