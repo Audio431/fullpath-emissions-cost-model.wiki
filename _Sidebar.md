@@ -1,5 +1,8 @@
+<details>
 # Meeting summary
-* [Meeting 1](https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1)
+[Meeting 1](https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1)
+</details>
+
 # Resources
 <details>
     <h3>Toggle Switch</h3>
