@@ -1,5 +1,3 @@
-
-
 # Meeting summary
 <details>
 <summary style="font-size: 24px;> Meetings </summary>
