@@ -1,6 +1,6 @@
 # Meeting summary
 <details>
-<summary style="font-size: 24px;"> Meetings </summary>
+<summary style="font-size: 25px;"> Meetings </summary>
 <a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a></h1>
 </details>
 
