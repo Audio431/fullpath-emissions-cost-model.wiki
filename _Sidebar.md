@@ -7,8 +7,9 @@
 # Resources
 <details>
 <summary> Tools for retrieving the metrics data  </summary>
-<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/WebDriver>WebDrive</a>
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/WebDriver>WebDriver</a>
 </details>
+
 <details>
 <summary>Firefox </summary>
 Gecko driver
