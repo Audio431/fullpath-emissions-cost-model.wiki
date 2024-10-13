@@ -1,9 +1,6 @@
 # What is WebDriver?
 a remote control interface for the web browser using driver server and communicate via wire protocol. <a href=https://developer.mozilla.org/en-US/docs/Web/WebDriver>more info</a>
 
-# Standard for WebDriver APIs
-Most of them follow the standard [W3C WebDriver](https://w3c.github.io/webdriver/) which provide structure of the protocol and how this driver  will be implemented.
-
 # Components
 Webdriver normally communicate between two sides. [more info](https://w3c.github.io/webdriver/#nodes)
 ## Local end (Client side)
@@ -18,3 +15,7 @@ classified into two types of nodes:
 * Endpoint Node:
   * The final destination in the communication chain, which directly implements the WebDriver protocol's steps.
   * This is typically the browser itself that executes the commands from the client.
+
+
+# Standard for WebDriver APIs
+Most of them follow the standard [W3C WebDriver](https://w3c.github.io/webdriver/) which provide structure of the protocol and how this driver  will be implemented.
