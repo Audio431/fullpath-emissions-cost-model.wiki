@@ -1,13 +1,13 @@
 # Meeting summary
 <details>
 <summary> Meetings </summary>
-<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a></h1>
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a>
 </details>
 
 # Resources
 <details>
 <summary> Tools for retrieving the metrics data  </summary>
-[WebDriver](https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/WebDriver)
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/WebDriver>WebDrive</a>
 </details>
 <details>
 <summary>Firefox </summary>
