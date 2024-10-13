@@ -6,7 +6,7 @@
 
 # Resources
 <details>
-<summary> Tools for retrieving the metrics data  <summary>
+<summary> Tools for retrieving the metrics data  </summary>
 WebDriver
 
 <summary>Firefox</summary>
