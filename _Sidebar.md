@@ -1,7 +1,7 @@
 # Meeting summary
 <details>
-<summary > Meetings </summary>
-<h1><a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a></h1>
+<h1><summary > Meetings </summary>
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a></h1>
 </details>
 
 # Resources
