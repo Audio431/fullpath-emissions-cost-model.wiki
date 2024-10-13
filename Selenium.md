@@ -117,3 +117,9 @@ Result
 * FirstMeaningfulPaint: 0.0
 * DomContentLoaded: 152281.36409
 * NavigationStart: 152280.464883
+
+## Potential limitations
+* Compatibility with Other Web Browsers
+Since Selenium uses the Chrome DevTools Protocol (CDP) to implement its API, the performance features are only available on Chromium-based browsers.
+* Flexibility
+Selenium follow to the old W3C WebDriver standard, so some current features may have been deprecated or may not be fully supported in certain browsers.
