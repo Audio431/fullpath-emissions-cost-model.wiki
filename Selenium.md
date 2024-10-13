@@ -5,4 +5,5 @@ https://www.selenium.dev/documentation/overview/
 
 The driver follows the standard [W3C Recommendation Dates:  05 June 2018](https://www.w3.org/TR/webdriver1/)
 
-
+This API starts the process of browser controlling by creating **driver sessions** (initialise Driver class object) with arguments of these followings:
+* options 
