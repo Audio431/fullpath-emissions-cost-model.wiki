@@ -1,5 +1,6 @@
+# Meeting summary
 <details>
-<summary> Meeting summary </summary>
+<summary > Meetings </summary>
 [Meeting 1](https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1)
 </details>
 
