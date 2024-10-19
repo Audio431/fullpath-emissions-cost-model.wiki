@@ -3,7 +3,7 @@
 **Date:** 14 October 2024 
 **Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
-**Progress made in last this week (including week of October 7th:)**
+**Progress made in last this week (including week of October 7th):**
 * Completed the initial outline of the project, including a user story and a brief description.
 * Continued research on profiling and existing tools relevant to the project, including:
   * DevTools, React
