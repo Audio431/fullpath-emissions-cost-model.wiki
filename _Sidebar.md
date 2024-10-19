@@ -1,8 +1,8 @@
 # Meeting summary
 <details>
 <summary> Meetings </summary>
-<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a>
-<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-2">Meeting 2</a>
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-1">Meeting 1</a><br>
+<a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-2">Meeting 2</a><br>
 <a href="https://github.com/Audio431/FullPath-EnergyEmissions-Cost-Model/wiki/Meeting-template">Meeting template</a>
 </details>
 
