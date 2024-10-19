@@ -1,4 +1,4 @@
-**Time:** 11:30AM (amount)
+**Time:** 11:30AM - 12:00PM (30 minutes)
 
 **Date:** 14 October 2024
 
