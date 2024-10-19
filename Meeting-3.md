@@ -15,7 +15,20 @@
 * Documented the research findings and organised them in the repository’s wiki.
 
 **Issues & Solutions:**
-*
+
+**[Issue 1]**
+
+There are concerns about the headless method approach mentioned in the email from the week of October 7th. Selenium seems to be deprecated, and the development of Web BIDI for bidirectional communication is still ongoing. Also, the W3C standard for the debugging protocol doesn’t appear to cover performance aspects.
+
+**[Solution]**
+
+The headless method is still a good option for the project. Instead of using Selenium, we can explore WebAssembly or JavaScript libraries to control the browser in a different way.
+
+----
+
+**Issue**
+
+Rega
 
 **Objectives for the coming week:**
 
