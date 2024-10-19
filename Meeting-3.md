@@ -3,17 +3,15 @@
 **Date:** 14 October 2024 
 **Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
-**Progress made in last this week:**
-PS. As the last week meeting is not happen so this will include the progress of week 7 October as well
-*  Done the very first outline of this project including user story and short description.
-*  Research more on the profiling and some existing tool that may related to this project:
-   * Devtools, React
-   * Gecko profiler, Firefox
-   * Selenium
-   * Puppeteer/Playwright (Debugger library)
-*  Did some demo using selenium to see what extent data been print after using performance api from CDP
-*  Wrote some information from research and classified in wiki of this repository.
-
+**Progress made in last this week (including week of October 7th:)**
+* Completed the initial outline of the project, including a user story and a brief description.
+* Continued research on profiling and existing tools relevant to the project, including:
+  * DevTools, React
+  * Gecko Profiler (Firefox)
+  * Selenium
+  * Puppeteer/Playwright (Debugger library)
+* Created a demo using Selenium to assess the data output when using the Performance API from the Chrome Debugging Protocol (CDP).
+* Documented the research findings and organised them in the repository’s wiki.
 
 **Issues & Solutions:**
 * 
