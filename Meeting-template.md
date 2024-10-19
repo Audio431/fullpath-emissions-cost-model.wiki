@@ -1,8 +1,8 @@
-**Time:** 12:00PM - 12:30PM (30 minutes)
+**Time:** time1 - time2 (amount)
 
-**Date:** 25 September 2024 
+**Date:** Day Month Year
 
-**Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
+**Attendants:** Attendant 1, Attendant 2
 
 **Progress made in the week:**
 * ------------------------
