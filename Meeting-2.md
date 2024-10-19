@@ -10,11 +10,11 @@
 
 **Issues & Solutions:**
 
-**Issue**
+**[Issue]**
 
 Uncertainty remains on how to effectively access performance metrics, and further research is required. Currently, only the Chrome Debugging Protocol has been identified, but its implementation hasn't been attempted.
 
-**Solution**
+**[Solution]**
 
 Professor suggested alternative methods for gathering performance metrics, such as:
 
