@@ -2,10 +2,10 @@
 
 **Date:** 14 October 2024
 
-**Attendants:** Attendant 1, Attendant 2
+**Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
 **Progress made in the week:**
-* ------------------------
+* 
 
 **Issues & Solutions:**
 * ------------------------
