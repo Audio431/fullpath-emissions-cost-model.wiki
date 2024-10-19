@@ -26,6 +26,7 @@
 
 
 - **Issue 2**
+
   Discussion on the user story (which one is possible with solid method and which is not capable)
   
   **Solution 2**
