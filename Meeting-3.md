@@ -1,6 +1,7 @@
 **Time:** 11:30AM - 12:00PM (30 minutes)
 
-**Date:** 14 October 2024 
+**Date:** 14 October 2024
+
 **Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
 **Progress made in last this week (including week of October 7th):**
@@ -14,8 +15,8 @@
 * Documented the research findings and organised them in the repository’s wiki.
 
 **Issues & Solutions:**
-* 
+*
 
 **Objectives for the coming week:**
 
-* ------------------------
+* 
