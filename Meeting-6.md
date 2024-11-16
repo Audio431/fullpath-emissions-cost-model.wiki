@@ -8,7 +8,8 @@
 
 * Continue on streamline CI-CD 
 ** Dug into the rdp (remote debugging procol) of web browser which used in web-ext that include method for install the temporary plugin, however seem to not have the method for requesting the uuid (only have request for general info of plugin .
-```{
+```
+{
   actor: 'server1.conn0.webExtensionDescriptor14',
   debuggable: true,
   hidden: false,
