@@ -1,8 +1,8 @@
 **Time:** 11:30AM - 12:00PM (30 minutes)
 
-**Date:** Day Month Year
+**Date:** 21 October 2024
 
-**Attendants:** Attendant 1, Attendant 2
+**Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
 **Progress made in the week:**
 * Outlined the project plan for the upcoming years by dividing it into two main themes: the Minimum Viable Product (MVP) theme and the Additional Features theme.
