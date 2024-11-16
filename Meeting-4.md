@@ -1,4 +1,4 @@
-**Time:** time1 - time2 (amount)
+**Time:** 11:30AM - 12:00PM (30 minutes)
 
 **Date:** Day Month Year
 
