@@ -26,7 +26,7 @@
   warnings: []
 }
 ```
-** Try the [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) method, which allows an external application to communicate with an extension through creating a manifest.json file in the browser's directory. This method facilitates the process of retrieving information. However, native messaging cannot operate in headless mode, leading to in multiple browser instances with distinct UUIDs. This becomes an issue when tests must run on a single browser instance.
+* Try the [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) method, which allows an external application to communicate with an extension through creating a manifest.json file in the browser's directory. This method facilitates the process of retrieving information. However, native messaging cannot operate in headless mode, leading to in multiple browser instances with distinct UUIDs. This becomes an issue when tests must run on a single browser instance.
 
 
 Issues
