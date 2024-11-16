@@ -31,10 +31,9 @@
 * Make simple implementation of this project by create some additional Devtools tab.
 
 **Issues & Solutions:**
-* From the
-** Might try getting from background script in the extension
+* As streamline testing problem mentioned above
+ * Might try obtaining data from the background script in the extension and passing it to local storage.
 
 **Objectives for the coming week:**
-* Begin basic implementation of the project extension.
-* Test whether the stub solution resolves the issue or find an alternative method to streamline web extension testing.
+* Start using a web bundler (Webpack) to integrate the React framework into the implementation of the extension.
 
