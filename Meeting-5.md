@@ -5,7 +5,7 @@
 **Attendants:** Atip Kajitamkul, Wim Vanderbauwhede
 
 **Progress made in the week:**
-* Set up CI/CD using web-ext, a command-line tool for building, running, and testing web extensions. This checks the linting of manifest.json and runs the extension temporarily in the browser. However, it still requires manual interaction on the web page to access the extension (due to the internal UUID).
+* Set up CI/CD using [web-ext](https://github.com/mozilla/web-ext/tree/7.1.1), a command-line tool for building, running, and testing web extensions. This checks the linting of manifest.json and runs the extension temporarily in the browser. However, it still requires manual interaction on the web page to access the extension (due to the internal UUID).
 * Set up automation to maintain dependencies in Git.
 
 **Issues & Solutions:**
