@@ -16,7 +16,6 @@
 
 <img width="529" alt="Unknown (5)" src="https://github.com/user-attachments/assets/a91fdcae-e331-411e-9cd8-da83ee5113ea" />
 
-
 **Issues & Solutions:**
 
 * CPU utilisation need the hardware information then required API for calculate this: [Boavizta](https://doc.api.boavizta.org/Explanations/boavizta_db/)
