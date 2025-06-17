@@ -14,4 +14,4 @@
 **Issues & Solutions:**
 
 * Write more on evaluation as what test environment used (OS, Web browser version), and write in category more than specific websites.
-Comments will be given for this evening
+* Comments of the dissertation will be given for this evening
